@@ -47,11 +47,9 @@ fn eigenvectors_are_orthonormal() {
 
 #[test]
 fn eigen_rejects_non_symmetric_and_non_square() {
-    assert!(
-        m(2, 2, &[1.0, 2.0, 3.0, 4.0])
-            .symmetric_eigen(1e-12, 100)
-            .is_err()
-    );
+    assert!(m(2, 2, &[1.0, 2.0, 3.0, 4.0])
+        .symmetric_eigen(1e-12, 100)
+        .is_err());
     assert!(matches!(
         Matrix::zeros(2, 3).unwrap().symmetric_eigen(1e-12, 100),
         Err(MatrixError::NotSquare { .. })

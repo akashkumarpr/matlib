@@ -35,10 +35,9 @@ fn least_squares_overdetermined() {
 #[test]
 fn least_squares_dimension_mismatch() {
     let a = Matrix::identity(2).unwrap();
-    assert!(
-        a.least_squares(&Vector::from_vec(vec![1.0, 2.0, 3.0]))
-            .is_err()
-    );
+    assert!(a
+        .least_squares(&Vector::from_vec(vec![1.0, 2.0, 3.0]))
+        .is_err());
 }
 
 #[test]

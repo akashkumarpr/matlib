@@ -259,9 +259,7 @@ fn error_messages_are_readable() {
         MatrixError::ZeroVector.to_string(),
         "Operation is undefined for a zero-length or zero-magnitude vector"
     );
-    assert!(
-        MatrixError::NotConverged { iterations: 3 }
-            .to_string()
-            .contains('3')
-    );
+    assert!(MatrixError::NotConverged { iterations: 3 }
+        .to_string()
+        .contains('3'));
 }

@@ -218,6 +218,6 @@ pub fn roots(coeffs: &[f64]) -> Result<Vec<Complex>, MatrixError> {
         result.extend(z);
     }
 
-    result.extend(std::iter::repeat_n(Complex::new(0.0, 0.0),zero_roots));
+    result.extend(std::iter::repeat_n(Complex::new(0.0, 0.0), zero_roots));
     Ok(result)
 }

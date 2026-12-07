@@ -85,12 +85,10 @@ fn condition_number_values() {
         10.0,
         1e-10,
     );
-    assert!(
-        m(2, 2, &[1.0, 2.0, 2.0, 4.0])
-            .condition_number()
-            .unwrap()
-            .is_infinite()
-    );
+    assert!(m(2, 2, &[1.0, 2.0, 2.0, 4.0])
+        .condition_number()
+        .unwrap()
+        .is_infinite());
 }
 
 #[test]

@@ -13,7 +13,7 @@ jobs:
         toolchain: [stable]
         include:
           - os: ubuntu-latest
-            toolchain: "1.73"
+            toolchain: "1.82"
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@master

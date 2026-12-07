@@ -1,6 +1,6 @@
 mod common;
 use common::*;
-use matlib::{LU, Matrix, MatrixError, Vector};
+use matlib::{Matrix, MatrixError, Vector, LU};
 
 #[test]
 fn lu_reconstructs_permuted_matrix() {
