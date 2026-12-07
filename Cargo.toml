@@ -1,0 +1,14 @@
+[package]
+name = "matlib"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.1"
+description = "A dependency-free, MATLAB-inspired numerical linear algebra library"
+authors = ["Akash Kumar P R"]
+license = "MIT"
+readme = "README.md"
+keywords = ["matrix", "linear-algebra", "numerical", "svd", "least-squares"]
+categories = ["mathematics", "science"]
+repository = "https://github.com/akashkmarpr/matlib"
+
+[dependencies]
