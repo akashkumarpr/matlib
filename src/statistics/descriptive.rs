@@ -39,7 +39,7 @@ impl Vector {
 
         let n = data.len();
 
-        let median = if n.is_multiple_of(2) {
+        let median = if (n % 2) == 0 {
             let a = data[n / 2 - 1];
             let b = data[n / 2];
 
